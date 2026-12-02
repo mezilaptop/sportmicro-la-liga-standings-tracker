@@ -1,0 +1,25 @@
+{  
+  "name": "sportmicro-la-liga-standings-tracker",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {  
+    "start": "vite",  
+    "build": "vite build",  
+    "dev": "vite",  
+    "test": "jest --passWithNoTests"  
+  },  
+  "dependencies": {  
+    "react": "^18.0.0",  
+    "react-dom": "^18.0.0",  
+    "axios": "^0.26.0",  
+    "@emotion/react": "^11.0.0",  
+    "@emotion/styled": "^11.0.0"  
+  },  
+  "devDependencies": {  
+    "vite": "^3.0.0",  
+    "@testing-library/react": "^13.0.0",  
+    "jest": "^27.0.0",  
+    "ts-jest": "^27.0.0",  
+    "@types/jest": "^27.0.0"  
+  }  
+}
